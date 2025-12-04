@@ -1,0 +1,21 @@
+.buttons-footer {
+    display: flex;
+    background-color: #161619;
+    padding: 20px 80px;
+    border-radius: 0 0 20px 20px;
+}
+
+.buttons-footer img {
+    width: 30px;
+    height: 30px;
+}
+
+.btn.footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-around;
+    background: none;
+    border: none;
+
+}
